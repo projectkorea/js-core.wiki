@@ -1,1 +1,2 @@
-Welcome to the study-js-core wiki!
+스터디 정리 목록
+[220129](https://github.com/projectkorea/study-js-core/wiki/220128-%EC%8A%A4%ED%84%B0%EB%94%94)
